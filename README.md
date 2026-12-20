@@ -1,6 +1,6 @@
 # Arclune verify
 
-Checks that an address on Robinhood Chain is an [Arclune](https://arclune-app.vercel.app) Launchpad token, with the same
+Checks that an address on Robinhood Chain is an [Arclune](https://arclune-apps.vercel.app) Launchpad token, with the same
 test that Explore runs before it lists a token.
 
 Any contract can emit the `ArcluneLaunch` event, so the event proves nothing. A token with a tax or a hidden mint can
